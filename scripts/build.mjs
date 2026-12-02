@@ -8,12 +8,15 @@ data.profile.resume='assets/Sachin-Bhosale-Resume.pdf';
 await fs.mkdir('dist',{recursive:true});
 await fs.cp('src/assets','dist/assets',{recursive:true});
 for(const file of ['index.html','styles.css','app.js'])await fs.copyFile('src/'+file,'dist/'+file);
-// Give changed styles a new URL so returning visitors receive the current layout.
+// Give changed styles and application code new URLs for returning visitors.
 const styles=(await fs.readFile('src/styles.css','utf8')).replace(/\r\n/g,'\n');
 const stylesheet='styles.'+createHash('sha256').update(styles).digest('hex').slice(0,12)+'.css';
-for(const file of await fs.readdir('dist'))if(/^styles\.[a-f0-9]{12}\.css$/.test(file))await fs.unlink(path.join('dist',file));
+const app=(await fs.readFile('src/app.js','utf8')).replace(/\r\n/g,'\n');
+const application='app.'+createHash('sha256').update(app).digest('hex').slice(0,12)+'.js';
+for(const file of await fs.readdir('dist'))if(/^(?:styles\.[a-f0-9]{12}\.css|app\.[a-f0-9]{12}\.js)$/.test(file))await fs.unlink(path.join('dist',file));
 await fs.writeFile(path.join('dist',stylesheet),styles);
-const html=(await fs.readFile('src/index.html','utf8')).replace('href="styles.css"','href="'+stylesheet+'"');
+await fs.writeFile(path.join('dist',application),app);
+const html=(await fs.readFile('src/index.html','utf8')).replace('href="styles.css"','href="'+stylesheet+'"').replace('src="app.js"','src="'+application+'"');
 await fs.writeFile('dist/index.html',html);
 await fs.writeFile('dist/data.json',JSON.stringify(data));
 await fs.mkdir('dist/vendor',{recursive:true});
