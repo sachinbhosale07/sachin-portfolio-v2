@@ -7,6 +7,8 @@ new vm.Script(app);
 const data=JSON.parse(await fs.readFile('dist/data.json','utf8'));
 const errors=[];
 if(data.caseStudies.length!==15||data.earlyProjects.length!==4||data.capabilities.length!==12||data.services.length!==6)errors.push('Content count mismatch');
+const portraitSources=[...html.matchAll(/<img\b[^>]*src="(assets\/sachin-[^"]+)"/g)].map(m=>m[1]);
+if(portraitSources.length!==5||new Set(portraitSources).size!==5)errors.push('Each of the five portrait sections must use a different image');
 const ids=new Set(data.caseStudies.map(p=>p.id));
 for(const c of data.capabilities)if(c.project&&!ids.has(c.project))errors.push('Unresolved case reference '+c.project);
 for(const p of [...data.caseStudies,...data.earlyProjects])try{await fs.access(path.join('dist',p.cover||p.image));}catch{errors.push('Missing project image '+p.name);}
