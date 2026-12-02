@@ -93,7 +93,7 @@
       });
       gsap.to('.spiral svg',{rotation:180,scale:1.8,ease:'none',scrollTrigger:{trigger:'.spiral-scene',start:'top bottom',end:'bottom top',scrub:.8}});
       $$('.feature-image').forEach((el,i)=>gsap.fromTo(el,{y:60,rotation:i%2?5:-5},{y:-45,rotation:i%2?-2:2,ease:'none',scrollTrigger:{trigger:el.closest('section'),start:'top bottom',end:'bottom top',scrub:1}}));
-      gsap.fromTo('.photo-break img',{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.photo-break',start:'top bottom',end:'bottom top',scrub:1}});
+      gsap.fromTo('.photo-break img',{yPercent:0},{yPercent:-4,ease:'none',scrollTrigger:{trigger:'.photo-break',start:'top bottom',end:'bottom top',scrub:1}});
       gsap.fromTo('.availability-layout>img',{y:100},{y:0,ease:'none',scrollTrigger:{trigger:'.availability',start:'top bottom',end:'bottom bottom',scrub:1}});
 
     });
