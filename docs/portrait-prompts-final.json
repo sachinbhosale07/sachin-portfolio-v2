@@ -1,0 +1,40 @@
+{
+  "tool": "Built-in Imagegen",
+  "selectedOn": "2026-12-02",
+  "bodyReference": "The user-approved original black-overshirt portrait is the body and likeness baseline.",
+  "hero": {
+    "asset": "src/assets/sachin-cutout.webp",
+    "status": "Retained user-approved portrait"
+  },
+  "styleReference": "https://daddyyankee.com/",
+  "portraits": [
+    {
+      "id": "sachin-intro-v4",
+      "section": "Introduction",
+      "asset": "src/assets/sachin-intro-v4.webp",
+      "transparent": true,
+      "finalPrompt": "Use case: identity-preserve. Image 1 is the edit target. IMAGE 2 IS THE USER-APPROVED BODY AND FACE BASELINE. Match the ordinary, moderately fit body proportions in image 2 exactly: its shoulder-to-head ratio, chest width, normal upper arms and forearms, natural neck and waist. The user explicitly rejected a much more muscular/bodybuilder version. Do not add muscle mass, bulging shoulders, oversized arms, a swollen chest, thick neck or sharp bodybuilding definition. Also do not make him skinny. His body must remain the moderate natural build of image 2, simply dressed in the outfit from image 1. Keep his face recognizable and close to image 2, with realistic pores and subtle asymmetry. Keep the outfit, pose, hairstyle, accessories, framing, hands, setting and soft lighting of image 1, correcting only the exaggerated body mass and any overprocessed skin. Real camera photography, natural fabric drape, no beauty retouching, no CGI gloss, no studio halo. One person; no text or logos. Retain the burgundy suede bomber, ivory ribbed shirt, charcoal trousers and silver watch. Preserve the three-quarter stance and natural almost-smile. Restore truly transparent alpha background and clean hair/clothing edges without glow. Keep whole hair, arms and hands in frame."
+    },
+    {
+      "id": "sachin-about-v5",
+      "section": "About",
+      "asset": "src/assets/sachin-about-v5.webp",
+      "transparent": false,
+      "finalPrompt": "Use case: identity-preserve. The reference is the user-approved portrait of Sachin Bhosale. Preserve this exact recognizable face, skin tone, hairstyle, facial hair, natural adult age, shoulder-to-head ratio and ordinary moderately fit body proportions. His actual body must stay as in this reference: no extra muscularity, no broadening or thickening arms or chest, and no slimming. Make a natural real-camera photograph with unretouched skin texture, subtle asymmetry and realistic garment drape, never plastic or glossy. Use only this person's appearance. No celebrity likeness, text, logos or watermarks. Replace a rejected patterned-shirt seated portrait with a more refined fashion portrait for a website about-section. Vertical 2:3 composition, framed from full head to lower chest. The subject wears a deep navy-black structured bomber jacket with subtle cream piping and small tasteful silver/cream botanical embroidery at the collar and upper chest over a plain black fine-knit top. Luxurious fabric, restrained details, not loud patterns. Keep the body angle and face almost identical to the approved reference, with a slight natural turn of the shoulders and eyes toward camera, calm natural expression. Soft window-like light, no dramatic rim lights. Simple very dark navy background with believable gentle shadow, tight photographic crop and a strong silhouette similar to fashion portrait treatment on the supplied Daddy Yankee website. Keep his hair intact and recognizable; no sunglasses, cap, earrings, heavy jewelry, pose exaggeration or muscular makeover. Do not include a stool, knees, clasped hands, a patterned camp-collar shirt or a tank top."
+    },
+    {
+      "id": "sachin-editorial-v5",
+      "section": "Editorial break",
+      "asset": "src/assets/sachin-editorial-v5.webp",
+      "transparent": false,
+      "finalPrompt": "Use case: identity-preserve. The reference is the user-approved portrait of Sachin Bhosale. Preserve this exact recognizable face, skin tone, hairstyle, facial hair, natural adult age, shoulder-to-head ratio and ordinary moderately fit body proportions. His actual body must stay as in this reference: no extra muscularity, no broadening or thickening arms or chest, and no slimming. Make a natural real-camera photograph with unretouched skin texture, subtle asymmetry and realistic garment drape, never plastic or glossy. Use only this person's appearance. No celebrity likeness, text, logos or watermarks. Replace a rejected artificial-looking laptop/workspace image with a natural standing fashion photograph for a full-width portfolio section. Wide 3:2 photograph with subject in the RIGHT HALF, waist-up, standing casually beside a real matte cobalt-blue plaster wall in soft outdoor daylight. Outfit: a well-fitted ivory denim trucker jacket with contrasting dark navy collar and understated metal buttons, a dark navy crew-neck top, dark tailored trousers and a simple silver watch. The jacket is premium and structured but must fit the SAME ordinary shoulder width and torso as the reference. Pose: relaxed slight lean against the wall, one hand casually in a trouser pocket, other resting at his side, body slightly angled, head gently turned left, easy natural small smile and eyes looking just off-camera. Leave the LEFT 35 percent as plain textured blue wall for a cream caption. Real fabric folds, natural skin and hair, restrained film grain, ordinary daylight, no artificial background blur. No office, desk, laptop, plant, chair, CGI backdrop, studio glow, staged business-stock-photo expression or extra people. Keep entire head and shoulders in frame; use a believable candid photograph rather than a hyper-polished magazine retouch."
+    },
+    {
+      "id": "sachin-available-v4",
+      "section": "Availability",
+      "asset": "src/assets/sachin-available-v4.webp",
+      "transparent": true,
+      "finalPrompt": "Use case: identity-preserve. Image 1 is the edit target. IMAGE 2 IS THE USER-APPROVED BODY AND FACE BASELINE. Match the ordinary, moderately fit body proportions in image 2 exactly: its shoulder-to-head ratio, chest width, normal upper arms and forearms, natural neck and waist. The user explicitly rejected a much more muscular/bodybuilder version. Do not add muscle mass, bulging shoulders, oversized arms, a swollen chest, thick neck or sharp bodybuilding definition. Also do not make him skinny. His body must remain the moderate natural build of image 2, simply dressed in the outfit from image 1. Keep his face recognizable and close to image 2, with realistic pores and subtle asymmetry. Keep the outfit, pose, hairstyle, accessories, framing, hands, setting and soft lighting of image 1, correcting only the exaggerated body mass and any overprocessed skin. Real camera photography, natural fabric drape, no beauty retouching, no CGI gloss, no studio halo. One person; no text or logos. Retain the navy jacket with subtle cream windowpane check, black knit layer, cream pleated trousers and watch. The tailoring should rest on normal-sized shoulders and a moderate torso like image 2. Preserve one hand in pocket and the other near the cuff and the friendly natural expression. Truly transparent alpha background, no floor or background glow. Keep full head, elbows and hands inside the portrait."
+    }
+  ]
+}
