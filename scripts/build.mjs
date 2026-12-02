@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 const project=process.cwd();
 const source=JSON.parse(await fs.readFile('src/content-source.json','utf8'));
 const data={profile:source.profile,about:source.about.currentVisibleCopy,experience:source.experience,services:source.services,capabilities:source.capabilities,skills:source.skills,caseStudies:source.caseStudies.map(p=>({...p,cover:'assets/'+p.id+'.webp',logo:undefined})),earlyProjects:source.earlyProjects.map(p=>({...p,image:'assets/'+({'Spotify Clone':'spotify','iChat':'ichat','AnimeWear':'animewear','Quiz App':'quiz'})[p.name]+'.webp'}))};
@@ -7,6 +8,13 @@ data.profile.resume='assets/Sachin-Bhosale-Resume.pdf';
 await fs.mkdir('dist',{recursive:true});
 await fs.cp('src/assets','dist/assets',{recursive:true});
 for(const file of ['index.html','styles.css','app.js'])await fs.copyFile('src/'+file,'dist/'+file);
+// Give changed styles a new URL so returning visitors receive the current layout.
+const styles=(await fs.readFile('src/styles.css','utf8')).replace(/\r\n/g,'\n');
+const stylesheet='styles.'+createHash('sha256').update(styles).digest('hex').slice(0,12)+'.css';
+for(const file of await fs.readdir('dist'))if(/^styles\.[a-f0-9]{12}\.css$/.test(file))await fs.unlink(path.join('dist',file));
+await fs.writeFile(path.join('dist',stylesheet),styles);
+const html=(await fs.readFile('src/index.html','utf8')).replace('href="styles.css"','href="'+stylesheet+'"');
+await fs.writeFile('dist/index.html',html);
 await fs.writeFile('dist/data.json',JSON.stringify(data));
 await fs.mkdir('dist/vendor',{recursive:true});
 for(const name of ['gsap','ScrollTrigger','SplitText'])await fs.copyFile('node_modules/gsap/dist/'+name+'.min.js','dist/vendor/'+name+'.min.js');
