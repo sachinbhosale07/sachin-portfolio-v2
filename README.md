@@ -36,7 +36,7 @@ The contact form retains the Getform endpoint from Sachin's existing portfolio. 
 
 ## Media and fonts
 
-New editorial portraits were generated with built-in Imagegen using the user-provided Instagram photo references. Generation prompts are retained in `docs/portrait-prompts.json`. They are editorial illustrations of the portfolio owner rather than documentary photographs. Thirteen live project homepages were captured with Firecrawl, and four early project interfaces were rendered from their original public repositories. Capture sources are listed in `docs/homepage-screenshots.json`. Projects without a public homepage retain their existing project artwork. Fonts are Anton, Inter Tight and Bodoni Moda, served locally. Animation package notices remain with the vendor files.
+The user-approved hero portrait is retained, with four additional editorial portraits generated using built-in Imagegen. Each section has a different outfit, pose and image, with the approved original portrait guiding body proportions. The selected prompts and section mapping are retained in `docs/portrait-prompts-final.json`. They are editorial illustrations of the portfolio owner rather than documentary photographs. Thirteen live project homepages were captured with Firecrawl, and four early project interfaces were rendered from their original public repositories. Capture sources are listed in `docs/homepage-screenshots.json`. Projects without a public homepage retain their existing project artwork. Fonts are Anton, Inter Tight and Bodoni Moda, served locally. Animation package notices remain with the vendor files.
 
 ## Deployment
 
