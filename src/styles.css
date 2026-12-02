@@ -32,3 +32,4 @@
 
 /* Match the image box to the portrait ratio used by the dissolve effect. */
 .intro-portrait{width:auto}
+.journey-image img{height:auto}
