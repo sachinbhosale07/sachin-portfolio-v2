@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "content": {"professionalProjects":15,"earlyProjects":4,"capabilities":12,"services":6,"localAssets":"passed"},
+  "browser": {
+    "checkedWidths": [390,538,1440],
+    "method": "Live app browser for the main preview; local iframe harness for phone and desktop compositions.",
+    "projectFilters": "All work returned 15 projects; Plugins returned 6.",
+    "caseStudy": "Dynamic SEO Dates opened with contribution, problem, work and outcome; closing restored the archive.",
+    "menu": "Opened and closed; work and contact chapter navigation checked.",
+    "motion": "Motion control switched off and restored; system preference is supported in source.",
+    "contact": "Three required fields rejected an empty submission. No real message was sent.",
+    "images": "No broken images observed.",
+    "console": "No errors observed during the interaction checks."
+  },
+  "limits": ["Actual contact endpoint delivery has not been tested.","New portraits are AI-generated from the supplied photo references.","This implementation recreates the reference's main design and motion patterns; it does not claim identical proprietary shaders or every reference interaction."]
+}
