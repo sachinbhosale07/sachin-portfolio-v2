@@ -1,0 +1,126 @@
+{
+  "capturedOn": "2026-12-02",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "officialHomepages": [
+    {
+      "id": "fitness-buddy",
+      "url": "https://my-fitness-buddy-kappa.vercel.app/",
+      "title": "Manage your gym. Grow your business. · My Fitness Buddy",
+      "capturedAt": "2026-12-02T06:41:52.156Z",
+      "asset": "src/assets/fitness-buddy.webp"
+    },
+    {
+      "id": "affdigest",
+      "url": "https://affdigest.com/",
+      "title": "AFFDigest: Affiliate Marketing News, Guides & Best Networks",
+      "capturedAt": "2026-12-02T06:41:52.933Z",
+      "asset": "src/assets/affdigest.webp"
+    },
+    {
+      "id": "affdude",
+      "url": "https://affdude.com/",
+      "title": "AFFDude — Affiliate intelligence for your next move",
+      "capturedAt": "2026-12-02T06:42:01.766Z",
+      "asset": "src/assets/affdude.webp"
+    },
+    {
+      "id": "esimtweaks",
+      "url": "https://esimtweaks.com/",
+      "title": "Compare Travel eSIMs & Coupon Codes (2026) | eSIMTweaks",
+      "capturedAt": "2026-12-02T06:42:02.384Z",
+      "asset": "src/assets/esimtweaks.webp"
+    },
+    {
+      "id": "affmashup",
+      "url": "https://affmashup.com/",
+      "title": "Affiliate Marketing Events & Conferences 2026-2027",
+      "capturedAt": "2026-12-02T06:42:10.187Z",
+      "asset": "src/assets/affmashup.webp"
+    },
+    {
+      "id": "esimaddict",
+      "url": "https://esimaddict.com/",
+      "title": "Compare eSIM plans by price per GB — eSIMAddict",
+      "capturedAt": "2026-12-02T06:42:11.113Z",
+      "asset": "src/assets/esimaddict.webp"
+    },
+    {
+      "id": "esimninja",
+      "url": "https://esimninja.com/",
+      "title": "eSimNinja – Compare 34,252 Travel eSIM Plans & Deals",
+      "capturedAt": "2026-12-02T06:42:17.373Z",
+      "asset": "src/assets/esimninja.webp"
+    },
+    {
+      "id": "hostingscale",
+      "url": "https://hostingscale.com/",
+      "title": "Hosting Comparison Built on Real Data | HostingScale",
+      "capturedAt": "2026-12-02T06:42:19.637Z",
+      "asset": "src/assets/hostingscale.webp"
+    },
+    {
+      "id": "affinco",
+      "url": "https://affinco.com/",
+      "title": "AI Marketing & Automation Agency Since 2017 | AFFiNCO",
+      "capturedAt": "2026-12-02T06:42:30.875Z",
+      "asset": "src/assets/affinco.webp"
+    },
+    {
+      "id": "proxymojo",
+      "url": "https://proxymojo.com/",
+      "title": "ProxyMojo: proxy, VPN and privacy tools compared on evidence",
+      "capturedAt": "2026-12-02T06:42:33.291Z",
+      "asset": "src/assets/proxymojo.webp"
+    },
+    {
+      "id": "affmaven",
+      "url": "https://affmaven.com/",
+      "title": "AFFMaven - Learn Affiliate Marketing, Blogging, and SEO",
+      "capturedAt": "2026-12-02T06:44:27.709Z",
+      "asset": "src/assets/affmaven.webp"
+    },
+    {
+      "id": "affninja",
+      "url": "https://affninja.com/",
+      "title": "AffNinja — Affiliate Marketing Guides, Reviews & Expert Tips",
+      "capturedAt": "2026-12-02T06:44:27.947Z",
+      "asset": "src/assets/affninja.webp"
+    },
+    {
+      "id": "aimojo",
+      "url": "https://aimojo.io/",
+      "title": "Best AI Tools Directory: 1,200+ Reviewed AI Tools | AIMOJO",
+      "capturedAt": "2026-12-02T06:44:43.400Z",
+      "asset": "src/assets/aimojo.webp"
+    }
+  ],
+  "earlyProjects": [
+    {
+      "id": "spotify",
+      "source": "https://github.com/sachinbhosale07/SpotifyClone-MusicApp",
+      "method": "Local render of the original public repository",
+      "asset": "src/assets/spotify.webp"
+    },
+    {
+      "id": "ichat",
+      "source": "https://github.com/sachinbhosale07/RealTimeChatApp-iChat",
+      "method": "Local render of the original public repository",
+      "asset": "src/assets/ichat.webp"
+    },
+    {
+      "id": "animewear",
+      "source": "https://github.com/sachinbhosale07/E-commerceWebsite-AnimeWear",
+      "method": "Local render of the original public repository",
+      "asset": "src/assets/animewear.webp"
+    },
+    {
+      "id": "quiz",
+      "source": "https://github.com/sachinbhosale07/Quizz-app",
+      "method": "Local render of the original public repository",
+      "asset": "src/assets/quiz.webp"
+    }
+  ]
+}
