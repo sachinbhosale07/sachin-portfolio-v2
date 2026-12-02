@@ -1,0 +1,17 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const project=process.cwd();
+const source=JSON.parse(await fs.readFile('src/content-source.json','utf8'));
+const data={profile:source.profile,about:source.about.currentVisibleCopy,experience:source.experience,services:source.services,capabilities:source.capabilities,skills:source.skills,caseStudies:source.caseStudies.map(p=>({...p,cover:'assets/'+p.id+'.webp',logo:undefined})),earlyProjects:source.earlyProjects.map(p=>({...p,image:'assets/'+({'Spotify Clone':'spotify','iChat':'ichat','AnimeWear':'animewear','Quiz App':'quiz'})[p.name]+'.webp'}))};
+data.profile.resume='assets/Sachin-Bhosale-Resume.pdf';
+await fs.mkdir('dist',{recursive:true});
+await fs.cp('src/assets','dist/assets',{recursive:true});
+for(const file of ['index.html','styles.css','app.js'])await fs.copyFile('src/'+file,'dist/'+file);
+await fs.writeFile('dist/data.json',JSON.stringify(data));
+await fs.mkdir('dist/vendor',{recursive:true});
+for(const name of ['gsap','ScrollTrigger','SplitText'])await fs.copyFile('node_modules/gsap/dist/'+name+'.min.js','dist/vendor/'+name+'.min.js');
+await fs.copyFile('node_modules/lenis/dist/lenis.min.js','dist/vendor/lenis.min.js');
+const notices=await Promise.all(['anton-OFL.txt','inter-tight-OFL.txt','bodoni-moda-OFL.txt','lenis-LICENSE.txt'].map(async name=>name+'\n\n'+await fs.readFile('docs/'+name,'utf8')));
+await fs.writeFile('dist/assets/THIRD-PARTY-NOTICES.txt',notices.join('\n\n----------------\n\n')+'\n\nGSAP: https://gsap.com/standard-license/\n');
+await fs.writeFile('dist/.nojekyll','');
+console.log('Built static portfolio in '+path.join(project,'dist'));
