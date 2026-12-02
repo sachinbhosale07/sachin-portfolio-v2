@@ -1,0 +1,842 @@
+{
+  "profile": {
+    "name": "Sachin Bhosale",
+    "title": "WordPress & Full-Stack Developer",
+    "location": "Nagpur, Maharashtra, India",
+    "email": "sachin.work2424@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sachin-bhosale04/",
+    "github": "https://github.com/sachinbhosale07",
+    "resume": "https://sachinbhosale07.github.io/Sachin-Bhosale-Resume.pdf",
+    "intro": "WordPress and full-stack developer building practical websites, custom plugins and web apps with Next.js, TypeScript, Supabase and technical SEO. AI-assisted development and vibe coding, backed by review and testing."
+  },
+  "about": {
+    "currentVisibleCopy": "I build practical websites and web apps with WordPress, Next.js and Supabase. At Affinco, I bring development and technical SEO together. As a vibe coder, I use AI to explore ideas, build faster and refine the details — then test what goes live.",
+    "additionalSourceCopy": {
+      "paragraphs": [
+        "I work where WordPress development, search optimisation, content publishing and affiliate marketing meet. I focus on how a website loads, how editors manage it, how search engines understand it and how visitors move toward the intended action.",
+        "I prefer lightweight, maintainable solutions over complicated plugin stacks. When a focused custom feature can solve the problem better, I build it around the website's actual workflow."
+      ],
+      "focus": [
+        {
+          "title": "WordPress Development",
+          "text": "Custom themes, block patterns and lean page setups built for reliability and fast editing."
+        },
+        {
+          "title": "Custom Plugins",
+          "text": "Focused PHP and Gutenberg extensions that solve exact needs without bloat."
+        },
+        {
+          "title": "Technical SEO",
+          "text": "Schema markup, semantic HTML and content structure for search engines and AI answers."
+        },
+        {
+          "title": "Speed & Core Web Vitals",
+          "text": "Caching, image optimisation and script cleanup for fast, stable pages."
+        }
+      ]
+    }
+  },
+  "experience": [
+    {
+      "company": "Affinco",
+      "companyUrl": "https://affinco.com",
+      "role": "WordPress Developer & SEO Specialist",
+      "location": "Nagpur, India",
+      "start": "Jan 2023",
+      "startDate": "2023-01-04",
+      "end": "Present",
+      "points": [
+        "Develop and maintain websites for Affinco and its publishing brands, including AFFMaven, AFFNinja, AIMojo and AFFDude.",
+        "Build lightweight custom WordPress plugins and Gutenberg blocks, such as Dynamic SEO Dates for auto-updating dates in content.",
+        "Create affiliate UI components: click-to-copy coupon boxes, deal grids, comparison tables and review templates.",
+        "Implement technical SEO: JSON-LD schema, semantic HTML, internal linking, sitemaps and content structure for AI answer engines.",
+        "Improve Core Web Vitals through caching, image optimisation, script deferral and Cloudflare configuration.",
+        "Handle ongoing maintenance: updates, security hardening, site migrations and troubleshooting."
+      ]
+    }
+  ],
+  "services": [
+    {
+      "name": "WordPress websites",
+      "description": "From a first page to a busy publishing platform. Custom themes, thoughtful layouts and an editing experience that makes sense."
+    },
+    {
+      "name": "Plugins & Gutenberg",
+      "description": "Small, focused tools for the way you work. Custom PHP plugins, Gutenberg blocks and useful features without an oversized plugin stack."
+    },
+    {
+      "name": "Headless & web apps",
+      "description": "WordPress content with a Next.js frontend, or a focused web app with Supabase. Practical interfaces and workflows shaped around the people using them."
+    },
+    {
+      "name": "Technical SEO",
+      "description": "A solid foundation for being found. Semantic markup, structured data, internal links and content built for people and search engines."
+    },
+    {
+      "name": "Speed & performance",
+      "description": "Less waiting, more doing. Image optimisation, caching and careful script loading, with Core Web Vitals in mind."
+    },
+    {
+      "name": "Care & maintenance",
+      "description": "The work that keeps a good site running. Updates, migrations, security hardening and patient troubleshooting."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "pipelines",
+      "title": "Data pipelines & feeds",
+      "icon": "pipeline",
+      "tools": [
+        "PHP",
+        "MySQL",
+        "Provider APIs"
+      ],
+      "description": "Pull plans and prices from many provider feeds, normalise them and keep them current with safe, repeatable syncs.",
+      "project": "esimaddict",
+      "evidence": "See the data pipeline in eSIMAddict"
+    },
+    {
+      "id": "plugins",
+      "title": "Custom WordPress plugins",
+      "icon": "plugin",
+      "tools": [
+        "PHP",
+        "Composer",
+        "WP-CLI"
+      ],
+      "description": "Build platform plugins with their own tables, post types, templates and admin tools instead of stacking third-party plugins.",
+      "project": "hostingscale",
+      "evidence": "See the platform plugin in HostingScale"
+    },
+    {
+      "id": "ai-content",
+      "title": "AI workflows with human review",
+      "icon": "ai",
+      "tools": [
+        "Firecrawl",
+        "LLM APIs",
+        "Human review"
+      ],
+      "description": "Collect facts from the web, draft with AI and keep a person in charge, with a source and a check date on every fact.",
+      "project": "affdigest",
+      "evidence": "See sourced data in AFFDigest"
+    },
+    {
+      "id": "ai-agents",
+      "title": "AI agents for WordPress",
+      "icon": "agent",
+      "tools": [
+        "MCP",
+        "Claude Code",
+        "WordPress"
+      ],
+      "description": "Run live WordPress sites through AI agents, with checked files, backups and cache purges on every deploy.",
+      "project": "esimaddict",
+      "evidence": "See AI-run deploys in eSIMAddict"
+    },
+    {
+      "id": "performance",
+      "title": "Caching & performance",
+      "icon": "speed",
+      "tools": [
+        "Nginx",
+        "Redis",
+        "Cloudflare"
+      ],
+      "description": "Find what blocks the page cache, tune server caching and keep data-heavy pages fast.",
+      "project": "esimninja",
+      "evidence": "See caching fixes in eSIMNinja"
+    },
+    {
+      "id": "seo-engineering",
+      "title": "Technical SEO engineering",
+      "icon": "seo",
+      "tools": [
+        "Technical SEO",
+        "Sitemaps",
+        "Rank Math"
+      ],
+      "description": "Keep thin pages out of search, return real 404s and redirects, and generate sitemaps and meta data from the data itself.",
+      "project": "proxymojo",
+      "evidence": "See SEO rules in ProxyMojo"
+    },
+    {
+      "id": "apis",
+      "title": "CMS & API integration",
+      "icon": "api",
+      "tools": [
+        "WordPress REST API",
+        "PHP",
+        "Next.js"
+      ],
+      "description": "Connect editorial content to usable frontends, with CMS-managed redirects and publishing workflows.",
+      "project": "affdude",
+      "evidence": "See API work in AFFDude"
+    },
+    {
+      "id": "databases",
+      "title": "Databases & access control",
+      "icon": "database",
+      "tools": [
+        "PostgreSQL",
+        "Supabase Auth",
+        "Row-level security"
+      ],
+      "description": "Structure application data and scope access by gym, staff role and member account.",
+      "project": "fitness-buddy",
+      "evidence": "See secure data work in My Fitness Buddy"
+    },
+    {
+      "id": "saas",
+      "title": "SaaS workflows",
+      "icon": "app",
+      "tools": [
+        "Next.js",
+        "TypeScript",
+        "Supabase"
+      ],
+      "description": "Build practical membership, renewal, invoicing and reporting workflows around daily operations.",
+      "project": "fitness-buddy",
+      "evidence": "See SaaS workflows in My Fitness Buddy"
+    },
+    {
+      "id": "testing",
+      "title": "Automated testing",
+      "icon": "testing",
+      "tools": [
+        "Jest",
+        "Vitest",
+        "Playwright"
+      ],
+      "description": "Check business logic, database behavior and browser interactions, including error paths and regressions.",
+      "project": "fitness-buddy",
+      "evidence": "See testing work in My Fitness Buddy"
+    },
+    {
+      "id": "delivery",
+      "title": "CI/CD & deployment",
+      "icon": "delivery",
+      "tools": [
+        "GitHub Actions",
+        "Vercel",
+        "Cloudflare Pages"
+      ],
+      "description": "Use versioned releases and build checks to move a working project from development to deployment.",
+      "href": "https://github.com/sachinbhosale07/sachinbhosale07.github.io/actions",
+      "evidence": "View this portfolio's build pipeline"
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessible, responsive UI",
+      "icon": "interface",
+      "tools": [
+        "Semantic HTML",
+        "Keyboard UX",
+        "Responsive CSS"
+      ],
+      "description": "Refine layouts, focus states and controls so the same experience works with a keyboard or a small screen.",
+      "project": "esimtweaks",
+      "evidence": "See responsive UI work in eSIMTweaks"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Web apps & AI-assisted development",
+      "items": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Vibe coding",
+        "AI-assisted development"
+      ]
+    },
+    {
+      "group": "WordPress",
+      "items": [
+        "WordPress",
+        "Custom Themes",
+        "Custom Plugins",
+        "Gutenberg",
+        "Kadence",
+        "Elementor"
+      ]
+    },
+    {
+      "group": "Development",
+      "items": [
+        "PHP",
+        "JavaScript",
+        "React",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Git"
+      ]
+    },
+    {
+      "group": "SEO",
+      "items": [
+        "Technical SEO",
+        "On-Page SEO",
+        "Schema Markup",
+        "AIO Content",
+        "Affiliate Content"
+      ]
+    },
+    {
+      "group": "Performance & Hosting",
+      "items": [
+        "Core Web Vitals",
+        "Caching",
+        "Image Optimisation",
+        "Cloudflare",
+        "Linux / Nginx",
+        "Site Migration"
+      ]
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "affdigest",
+      "name": "AFFDigest",
+      "category": "Affiliate network intelligence",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "WordPress",
+        "PHP",
+        "Custom plugin"
+      ],
+      "description": "A directory of affiliate and ad networks where every key fact carries a source and a check date.",
+      "role": "Lead developer: data model, custom plugin, templates & tools",
+      "problem": "Affiliate network reviews are often thin or out of date. Readers need facts they can check, and editors need one place to keep those facts current.",
+      "built": [
+        "A Network Matcher wizard whose match score comes from the same weights as the public rankings.",
+        "Head-to-head comparison pages whose verdicts are assembled from the data, including honest ties.",
+        "Verified payment proofs on reviews, a public data changelog and tracked outbound links."
+      ],
+      "engineering": [
+        {
+          "title": "Sourced data model",
+          "detail": "A custom WordPress plugin with its own tables, post types and taxonomies stores each fact with its source URL, check date and confidence. AI-assisted drafts are reviewed by a person before anything is published."
+        },
+        {
+          "title": "Private proofs, cached pages",
+          "detail": "Payment-proof files stay outside the media library and are only streamed to authorised editors. Pages for logged-out visitors are served from the page cache safely."
+        }
+      ],
+      "outcome": "Live at affdigest.com, tracking 134 affiliate networks and 26 ad networks (December 2026).",
+      "url": "https://affdigest.com/",
+      "linkLabel": "Visit AFFDigest",
+      "cover": "https://sachinbhosale07.github.io/covers/affdigest.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affdigest.png"
+    },
+    {
+      "id": "fitness-buddy",
+      "name": "My Fitness Buddy",
+      "category": "Gym management app",
+      "status": "Pilot",
+      "featured": true,
+      "groups": [
+        "Web apps"
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase"
+      ],
+      "description": "Memberships, renewals, staff roles and everyday gym operations in one workspace.",
+      "role": "Application development, interface refinement & testing",
+      "problem": "Gym teams need a clear view of memberships, payments and renewals, with different access for owners, receptionists, trainers and members.",
+      "built": [
+        "A gym dashboard with member search, enrollment and renewal workflows.",
+        "Invoices, payment records, printable receipts and reporting.",
+        "Role-based access, staff workflows and a private member portal."
+      ],
+      "engineering": [
+        {
+          "title": "Data & access",
+          "detail": "PostgreSQL migrations, Supabase Auth and row-level security scope records to the active gym and the user's role. Owners, receptionists, trainers and members have different access."
+        },
+        {
+          "title": "Testing & delivery",
+          "detail": "Vitest and Playwright support unit, database and browser checks. The application is deployed on Vercel for a controlled pilot, with public launch setup still in progress."
+        }
+      ],
+      "outcome": "Deployed for a controlled pilot. Public onboarding and the commercial launch are still in preparation.",
+      "url": "https://my-fitness-buddy-kappa.vercel.app/",
+      "linkLabel": "View pilot site",
+      "cover": "https://sachinbhosale07.github.io/covers/fitness-buddy.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/fitness.png"
+    },
+    {
+      "id": "affdude",
+      "name": "AFFDude",
+      "category": "Affiliate intelligence directory",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Headless"
+      ],
+      "stack": [
+        "Next.js",
+        "WordPress",
+        "Technical SEO"
+      ],
+      "description": "A searchable publishing platform for programs, networks, tools and deals.",
+      "role": "Headless WordPress integration, frontend development & technical SEO",
+      "problem": "A large mix of listings and editorial content needs useful discovery, consistent templates and a dependable path from WordPress editing to the public site.",
+      "built": [
+        "Search and content discovery across the directory and editorial pages.",
+        "Reusable review and deal layouts, filters and responsive interfaces.",
+        "Frontend integration for CMS redirects, canonical URLs and sitemap controls."
+      ],
+      "engineering": [
+        {
+          "title": "CMS integration",
+          "detail": "WordPress REST API content feeds a Next.js frontend. Published content and CMS-managed redirects need to stay consistent with public URLs, canonicals and sitemap rules."
+        }
+      ],
+      "outcome": "Published site with working discovery and CMS-managed redirects. Refinements cover both desktop and mobile layouts.",
+      "url": "https://affdude.com/",
+      "linkLabel": "Visit website",
+      "comparison": true,
+      "cover": "https://sachinbhosale07.github.io/covers/affdude.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affdude.png"
+    },
+    {
+      "id": "seller-tools-hub",
+      "name": "Seller Tools Hub",
+      "category": "Seller tools & comparisons",
+      "status": "In development",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Headless"
+      ],
+      "stack": [
+        "Next.js",
+        "WordPress",
+        "TypeScript"
+      ],
+      "description": "Tool profiles, comparisons, calculators and coupons for an informed seller stack.",
+      "role": "Frontend development, WordPress integration & quality checks",
+      "problem": "Sellers need to compare tools and offers without losing the editorial context. Editors need to manage that information in one place.",
+      "built": [
+        "A headless directory with tool profiles, comparison pages and calculators.",
+        "Coupon and affiliate-link components with consistent placement.",
+        "Reusable publishing templates, share images and responsive layouts."
+      ],
+      "outcome": "The newer implementation is verified in a local production build. Production configuration and release preparation remain in progress.",
+      "cover": "https://sachinbhosale07.github.io/covers/seller-tools-hub.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/seller.png"
+    },
+    {
+      "id": "esimtweaks",
+      "name": "eSIMTweaks",
+      "category": "Headless travel publishing",
+      "status": "In development",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Headless"
+      ],
+      "stack": [
+        "Next.js",
+        "WordPress",
+        "Reusable components"
+      ],
+      "description": "Review components, useful comparisons and coupon interactions for travel content.",
+      "role": "Headless frontend development, review components & responsive QA",
+      "problem": "Reviews and destination guides need a consistent presentation, readable comparisons and coupon controls that also work on small phones.",
+      "built": [
+        "Reusable review summaries, pros-and-cons lists and comparison charts.",
+        "Coupon-copy controls, expandable reviews and dismissible deal bars.",
+        "Consistent article cards across search, archives and related content."
+      ],
+      "engineering": [
+        {
+          "title": "Responsive interaction checks",
+          "detail": "Review blocks were checked at desktop and narrow-phone widths. Refinements include keyboard-operable dismiss controls, larger tap targets, clearer charts and coupon-copy feedback that recovers after repeated use."
+        }
+      ],
+      "outcome": "The headless rebuild shown in this case study is a development version, with component checks across desktop and phone widths.",
+      "url": "https://esimtweaks.com/",
+      "linkLabel": "View current website",
+      "cover": "https://sachinbhosale07.github.io/covers/esimtweaks.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/esimtweaks.png"
+    },
+    {
+      "id": "affmashup",
+      "name": "AFFMashup",
+      "category": "Affiliate events & community",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "Web apps"
+      ],
+      "stack": [
+        "Event discovery",
+        "Responsive UI",
+        "Technical SEO"
+      ],
+      "description": "Affiliate conferences, side events and useful planning tools in one place.",
+      "role": "Website development, event discovery & responsive interfaces",
+      "problem": "Conference and side-event information is spread across calendars and organizers, making it harder to plan a useful week.",
+      "built": [
+        "Searchable events with city, country and organizer navigation.",
+        "Calendar and side-event discovery around the main conferences.",
+        "Comparison and planning tools with clear event detail pages."
+      ],
+      "outcome": "Live initiative by AFFMaven × AFFINCO Group, with public event and community pages.",
+      "url": "https://affmashup.com/",
+      "linkLabel": "Visit AFFMashup",
+      "cover": "https://sachinbhosale07.github.io/covers/affmashup.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affmashup.png"
+    },
+    {
+      "id": "esimaddict",
+      "name": "eSIMAddict",
+      "category": "eSIM price-per-GB comparison",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "WordPress",
+        "PHP 8",
+        "MySQL"
+      ],
+      "description": "Travel eSIM plans ranked on what a gigabyte actually costs.",
+      "role": "Lead developer: data pipeline, custom plugin & performance",
+      "problem": "eSIM providers publish plans in different formats and units, so travellers can't easily compare the real cost of data.",
+      "built": [
+        "A feed pipeline that turns many providers' catalogues into per-country comparisons.",
+        "Price-per-GB rankings in which commission carries no weight.",
+        "Nightly catalogue refreshes and an index gate that keeps thin pages out of search."
+      ],
+      "engineering": [
+        {
+          "title": "Reliable syncs",
+          "detail": "Saved conditional-request state let test runs and failed runs affect the next real sync, and could end a multi-page feed early. Syncs now skip unchanged plans by comparing a content hash instead."
+        },
+        {
+          "title": "Large catalogues",
+          "detail": "Countries with very large catalogues are split into a main file and size-based parts, so pages stay within the size budget."
+        },
+        {
+          "title": "AI-run deploys",
+          "detail": "Production changes ship through an AI agent connected to WordPress over MCP. Files are checksum-verified, linted and backed up before they are written, and the page cache is purged afterwards."
+        }
+      ],
+      "outcome": "Live at esimaddict.com, comparing plans from 114 providers across 240 destinations (December 2026).",
+      "url": "https://esimaddict.com/",
+      "linkLabel": "Visit eSIMAddict",
+      "cover": "https://sachinbhosale07.github.io/covers/esimaddict.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/esimaddict.png"
+    },
+    {
+      "id": "esimninja",
+      "name": "eSIMNinja",
+      "category": "Travel eSIM comparison",
+      "status": "Live",
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "WordPress",
+        "PHP",
+        "Provider APIs"
+      ],
+      "description": "Travel eSIM plans and deals compared across countries, providers and networks.",
+      "role": "Developer: provider integrations, comparison pages & caching",
+      "problem": "Every eSIM provider shares its plans differently and prices change often. Visitors need current, comparable plans for their destination.",
+      "built": [
+        "Feed connectors for many providers, including signed APIs and online-store catalogues.",
+        "Comparison pages for each provider in each country.",
+        "Price history for every plan, with permanent redirects when provider names are corrected."
+      ],
+      "engineering": [
+        {
+          "title": "Concurrency & caching",
+          "detail": "Overlapping syncs created duplicate plans, so a database lock now allows only one sync at a time. A session opened while rendering pages was blocking the page cache and was removed."
+        }
+      ],
+      "outcome": "Live at esimninja.com, listing 34,252 plans (December 2026).",
+      "url": "https://esimninja.com/",
+      "linkLabel": "Visit eSIMNinja",
+      "cover": "https://sachinbhosale07.github.io/covers/esimninja.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/esimninja.png"
+    },
+    {
+      "id": "hostingscale",
+      "name": "HostingScale",
+      "category": "Hosting comparison platform",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "WordPress",
+        "PHP",
+        "Kadence"
+      ],
+      "description": "Web hosting compared on computed scores, renewal prices and verified coupons.",
+      "role": "Developer: platform plugin, templates & hosting advisor",
+      "problem": "Hosting deals often hide the renewal price and many rankings are never explained. Visitors need comparisons they can trust.",
+      "built": [
+        "A custom platform plugin with dedicated templates for providers, plans, rankings and coupons.",
+        "A hosting advisor that ranks real plans with fixed rules, with optional AI explanations.",
+        "A renewal-price report with CSV export, and rankings that keep their score breakdown."
+      ],
+      "engineering": [
+        {
+          "title": "No invented data",
+          "detail": "When a value is missing, the page shows a dash or \"not yet scored\" instead of a guess."
+        },
+        {
+          "title": "Safe launch",
+          "detail": "Affiliate links saved as full local addresses would have broken on the live domain, so they are now stored relative to the site. One cache-purge helper works across several cache plugins."
+        }
+      ],
+      "outcome": "Live at hostingscale.com.",
+      "url": "https://hostingscale.com/",
+      "linkLabel": "Visit HostingScale",
+      "cover": "https://sachinbhosale07.github.io/covers/hostingscale.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/hostingscale.png"
+    },
+    {
+      "id": "proxymojo",
+      "name": "ProxyMojo",
+      "category": "Proxy & privacy tools directory",
+      "status": "Live",
+      "featured": true,
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "WordPress",
+        "PHP",
+        "Accessibility"
+      ],
+      "description": "Proxy providers, VPNs and privacy tools compared on sourced prices and recorded specifications.",
+      "role": "Developer: directory plugin, data rules & accessibility",
+      "problem": "Proxy prices are hard to compare because providers advertise bulk \"from\" prices. Visitors need the price of the smallest plan they can actually buy.",
+      "built": [
+        "Provider profiles whose offerings and prices are approved before they are published.",
+        "Review checks, an indexability gate and dedicated sitemaps.",
+        "Glossary and legal pages built on the same templates."
+      ],
+      "engineering": [
+        {
+          "title": "Honest prices",
+          "detail": "The entry price is always the smallest plan you can buy. About 15 profiles were corrected to follow that rule."
+        },
+        {
+          "title": "Accessibility & SEO",
+          "detail": "Colour-contrast failures went from 15 to 0, and archive pages that had empty meta descriptions now have one."
+        }
+      ],
+      "outcome": "Live at proxymojo.com, comparing 76 providers and tools (December 2026).",
+      "url": "https://proxymojo.com/",
+      "linkLabel": "Visit ProxyMojo",
+      "cover": "https://sachinbhosale07.github.io/covers/proxymojo.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/proxymojo.png"
+    },
+    {
+      "id": "dynamic-dates",
+      "name": "Dynamic SEO Dates",
+      "category": "Custom WordPress plugin",
+      "status": "Built",
+      "groups": [
+        "WordPress",
+        "Plugins"
+      ],
+      "stack": [
+        "PHP",
+        "Gutenberg",
+        "WordPress"
+      ],
+      "description": "Server-rendered date shortcodes and editor tools that reduce repetitive content updates.",
+      "role": "Plugin development & Block Editor tools",
+      "problem": "Dates in evergreen content and SEO fields become repetitive maintenance work when they are written by hand.",
+      "built": [
+        "Date, year, month, age, countdown and event shortcodes.",
+        "Server-rendered output using the WordPress site's date and timezone settings.",
+        "Block Editor tools and a shortcode reference inside WordPress."
+      ],
+      "outcome": "A working plugin that removes repetitive date updates from evergreen content and SEO fields.",
+      "cover": "https://sachinbhosale07.github.io/covers/dynamic-dates.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/dates.png"
+    },
+    {
+      "id": "affinco",
+      "name": "Affinco",
+      "category": "Company website",
+      "description": "Development and ongoing care for the agency I work with.",
+      "url": "https://affinco.com/",
+      "linkLabel": "Visit website",
+      "status": "Live",
+      "groups": [
+        "WordPress"
+      ],
+      "stack": [
+        "WordPress",
+        "Technical SEO",
+        "Maintenance"
+      ],
+      "role": "Development, optimisation & ongoing care at Affinco",
+      "problem": "Busy publishing and marketing websites need useful interfaces, maintainable content workflows and dependable ongoing support.",
+      "built": [
+        "WordPress layouts and practical content components.",
+        "Technical SEO and performance-focused refinements.",
+        "Ongoing maintenance and responsive interface checks."
+      ],
+      "outcome": "Work delivered as part of the Affinco team. The linked website represents the wider team's ongoing work.",
+      "cover": "https://sachinbhosale07.github.io/covers/affinco.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affinco.png"
+    },
+    {
+      "id": "affmaven",
+      "name": "AFFMaven",
+      "category": "Publishing website",
+      "description": "WordPress development, technical SEO and ongoing publishing support.",
+      "url": "https://affmaven.com/",
+      "linkLabel": "Visit website",
+      "status": "Live",
+      "groups": [
+        "WordPress"
+      ],
+      "stack": [
+        "WordPress",
+        "Technical SEO",
+        "Maintenance"
+      ],
+      "role": "Development, optimisation & ongoing care at Affinco",
+      "problem": "Busy publishing and marketing websites need useful interfaces, maintainable content workflows and dependable ongoing support.",
+      "built": [
+        "WordPress layouts and practical content components.",
+        "Technical SEO and performance-focused refinements.",
+        "Ongoing maintenance and responsive interface checks."
+      ],
+      "outcome": "Work delivered as part of the Affinco team. The linked website represents the wider team's ongoing work.",
+      "cover": "https://sachinbhosale07.github.io/covers/affmaven.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affmaven.png"
+    },
+    {
+      "id": "affninja",
+      "name": "AFFNinja",
+      "category": "Publishing website",
+      "description": "Practical development and maintenance for an affiliate publishing brand.",
+      "url": "https://affninja.com/",
+      "linkLabel": "Visit website",
+      "status": "Live",
+      "groups": [
+        "WordPress"
+      ],
+      "stack": [
+        "WordPress",
+        "Technical SEO",
+        "Maintenance"
+      ],
+      "role": "Development, optimisation & ongoing care at Affinco",
+      "problem": "Busy publishing and marketing websites need useful interfaces, maintainable content workflows and dependable ongoing support.",
+      "built": [
+        "WordPress layouts and practical content components.",
+        "Technical SEO and performance-focused refinements.",
+        "Ongoing maintenance and responsive interface checks."
+      ],
+      "outcome": "Work delivered as part of the Affinco team. The linked website represents the wider team's ongoing work.",
+      "cover": "https://sachinbhosale07.github.io/covers/affninja.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/affninja.png"
+    },
+    {
+      "id": "aimojo",
+      "name": "AIMojo",
+      "category": "AI tools directory",
+      "description": "Development, optimisation and care for a tools discovery platform.",
+      "url": "https://aimojo.io/",
+      "linkLabel": "Visit website",
+      "status": "Live",
+      "groups": [
+        "WordPress"
+      ],
+      "stack": [
+        "WordPress",
+        "Technical SEO",
+        "Maintenance"
+      ],
+      "role": "Development, optimisation & ongoing care at Affinco",
+      "problem": "Busy publishing and marketing websites need useful interfaces, maintainable content workflows and dependable ongoing support.",
+      "built": [
+        "WordPress layouts and practical content components.",
+        "Technical SEO and performance-focused refinements.",
+        "Ongoing maintenance and responsive interface checks."
+      ],
+      "outcome": "Work delivered as part of the Affinco team. The linked website represents the wider team's ongoing work.",
+      "cover": "https://sachinbhosale07.github.io/covers/aimojo.webp",
+      "logo": "https://sachinbhosale07.github.io/covers/logos/aimojo.png"
+    }
+  ],
+  "earlyProjects": [
+    {
+      "name": "Spotify Clone",
+      "type": "Web App",
+      "image": "https://raw.githubusercontent.com/sachinbhosale07/sachinbhosale07.github.io/3399f7903fcfa46c9fa37b0875688cc8b2e9d0c2/src/asset/projects/spotify.jpg",
+      "text": "Music player with a playlist, progress bar and play / pause / next controls.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "code": "https://github.com/sachinbhosale07/SpotifyClone-MusicApp"
+    },
+    {
+      "name": "iChat",
+      "type": "Web App",
+      "image": "https://raw.githubusercontent.com/sachinbhosale07/sachinbhosale07.github.io/3399f7903fcfa46c9fa37b0875688cc8b2e9d0c2/src/asset/projects/ichat.jpg",
+      "text": "Real-time group chat with join / leave notifications, built on Node.js and Socket.io.",
+      "tags": [
+        "Node.js",
+        "Socket.io",
+        "JavaScript"
+      ],
+      "code": "https://github.com/sachinbhosale07/RealTimeChatApp-iChat"
+    },
+    {
+      "name": "AnimeWear",
+      "type": "E-commerce Website",
+      "image": "https://raw.githubusercontent.com/sachinbhosale07/sachinbhosale07.github.io/3399f7903fcfa46c9fa37b0875688cc8b2e9d0c2/src/asset/projects/animewear.jpg",
+      "text": "Multi-page clothing store with shop, product, cart, blog and contact pages.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "code": "https://github.com/sachinbhosale07/E-commerceWebsite-AnimeWear"
+    },
+    {
+      "name": "Quiz App",
+      "type": "Web App",
+      "image": "https://raw.githubusercontent.com/sachinbhosale07/sachinbhosale07.github.io/3399f7903fcfa46c9fa37b0875688cc8b2e9d0c2/src/asset/projects/quiz.jpg",
+      "text": "Multiple-choice quiz that scores answers and shows the result at the end.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "code": "https://github.com/sachinbhosale07/Quizz-app"
+    }
+  ]
+}

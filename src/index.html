@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#3465a7">
+  <title>Sachin Bhosale — WordPress & Full-Stack Developer</title>
+  <meta name="description" content="Sachin Bhosale builds practical websites, custom WordPress plugins and full-stack applications. Explore the projects, the process and the work behind them.">
+  <meta property="og:title" content="Sachin Bhosale — The Work"><meta property="og:description" content="WordPress, full-stack development and the systems behind a useful website."><meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/sachin-cutout.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/gsap.min.js" defer></script><script src="vendor/ScrollTrigger.min.js" defer></script><script src="vendor/SplitText.min.js" defer></script><script src="vendor/lenis.min.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="intro" id="intro" aria-label="Portfolio introduction">
+    <div class="intro-mark" aria-hidden="true">SB</div>
+    <img class="intro-portrait" src="assets/sachin-cutout.webp" alt="Editorial portrait of Sachin Bhosale" fetchpriority="high">
+    <p class="intro-note">SACHIN BHOSALE<br>DEVELOPER · NAGPUR, INDIA</p>
+    <button class="line-button intro-enter" id="enter" disabled><span id="load-progress">0%</span></button>
+    <button class="intro-skip" id="skip-intro">Skip introduction</button>
+  </div>
+  <header class="header">
+    <a href="#contact" class="header-contact sketch">LET’S TALK</a>
+    <a href="assets/Sachin-Bhosale-Resume.pdf" target="_blank" rel="noopener" class="header-resume sketch">RESUME</a>
+    <a class="brand" href="#top" aria-label="Sachin Bhosale, back to top">SB<span aria-hidden="true"></span></a>
+    <span class="header-location">NAGPUR, IN</span>
+    <button class="menu-toggle sketch" id="menu-toggle" aria-controls="menu" aria-expanded="false">MENU</button>
+  </header>
+  <nav class="menu" id="menu" aria-label="Portfolio navigation" inert>
+    <div class="menu-label">Chapters</div>
+    <div class="menu-chapters"><a href="#journey"><small>01.</small><span>THE JOURNEY</span></a><a href="#work"><small>02.</small><span>THE WORK</span></a><a href="#capabilities"><small>03.</small><span>THE CRAFT</span></a></div>
+    <div class="menu-other"><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a><a href="assets/Sachin-Bhosale-Resume.pdf" target="_blank" rel="noopener">RESUME</a><div class="menu-social"><a href="https://github.com/sachinbhosale07" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sachin-bhosale04/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+  </nav>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <p class="hero-eyebrow accent">A developer, with the bigger picture in mind.</p>
+        <h1 class="hero-title" id="hero-title"><span>SACHIN</span><span>BHOSALE</span></h1>
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <img class="hero-portrait" src="assets/sachin-cutout.webp" alt="Sachin Bhosale wearing a black overshirt and ivory T-shirt" width="1024" height="1536">
+        <div class="hero-bottom"><p>WORDPRESS &<br>FULL-STACK DEVELOPER</p><p>NEXT.JS · SUPABASE<br>TECHNICAL SEO</p><a href="#work" class="line-button">EXPLORE THE WORK</a></div>
+        <span class="hero-side">AI-ASSISTED DEVELOPMENT · HUMAN REVIEW</span>
+      </div>
+    </section>
+    <section class="identity cream" id="about" aria-label="About Sachin">
+      <div class="identity-stage"><span class="identity-name name-left" aria-hidden="true">SACHIN</span><div class="identity-frame rough-frame"><img src="assets/sachin-cutout.webp" alt="Sachin Bhosale" loading="lazy"></div><span class="identity-name name-right" aria-hidden="true">BHOSALE</span><div class="chapter-list"><a href="#journey">THE JOURNEY<em>2023 — Today</em></a><a href="#work">THE WORK<em>Ideas into use</em></a><a href="#capabilities">THE CRAFT<em>How I build</em></a></div></div>
+      <div class="about-copy"><p class="reveal" id="about-copy"></p><p class="section-kicker">THE STORY SO FAR</p></div>
+    </section>
+    <section class="journey cream" id="journey" aria-labelledby="journey-heading"><h2 class="sr-only" id="journey-heading">The journey</h2><div class="journey-year"><div class="year-display" aria-label="2023" id="year-display"></div><p class="accent">The journey</p></div><div class="journey-stories"><article data-year="2023"><p class="eyebrow">JANUARY 2023 — PRESENT</p><h3 class="reveal">BUILDING<br>AT AFFINCO.</h3><p>WordPress Developer & SEO Specialist. Developing and maintaining publishing websites, custom plugins and the everyday systems that keep them useful.</p><div class="journey-image rough-frame"><img src="assets/affinco.webp" alt="Affinco company website" loading="lazy"></div><p class="small">Affinco · Nagpur, India</p></article><article data-year="2026"><p class="eyebrow">THE WORK, TODAY</p><h3 class="reveal">FROM WEBSITES<br>TO SYSTEMS.</h3><p>Comparison platforms. Provider feeds. Headless publishing. Gym management. Practical products built with WordPress, PHP, Next.js and Supabase.</p><p>AI helps me explore and build. Review, testing and refinement shape what ships.</p><div class="journey-image rough-frame"><img src="assets/affdude.webp" alt="AFFDude publishing website" loading="lazy"></div></article></div></section>
+    <section class="spiral-scene blue" aria-label="From an idea to a working website"><div class="spiral-sticky"><div class="spiral" aria-hidden="true"><svg viewBox="0 0 600 600"><path d="M300 300c-20-70 90-100 120-20s-80 170-170 90-20-220 90-220 240 150 160 270S190 540 100 370 170 40 340 70s250 270 110 410"/></svg></div><p class="spiral-year accent">IDEA / BUILD / REFINE</p><h2 class="giant reveal">MAKE<br>IT WORK.</h2><p class="spiral-caption">Useful websites. Thoughtful interfaces.<br>The details behind them.</p></div></section>
+    <section class="work-intro red" id="work"><p class="section-kicker">REAL PROJECTS. A CLOSER LOOK.</p><h2 class="giant reveal">BUILT FOR<br>THE WEB.</h2><p class="work-intro-copy">Directories, platforms and applications.<br>Here’s what went into them.</p></section>
+    <div id="feature-scenes"></div>
+    <section class="photo-break"><img src="assets/sachin-editorial.webp" alt="Editorial studio portrait of Sachin against a blue wall" loading="lazy"><p class="accent">The work is in the details.</p></section>
+    <section class="archive cream" id="projects" aria-labelledby="projects-heading"><div class="archive-head"><h2 id="projects-heading" class="display reveal">ALL THE<br>WORK.</h2><div><p>15 professional projects.<br>Each with a story behind it.</p><div class="filters" role="group" aria-label="Filter projects" id="filters"></div></div></div><p class="results-count" id="results-count" aria-live="polite"></p><div class="project-list" id="project-list"></div></section>
+    <section class="craft blue" id="capabilities"><div class="craft-head"><p class="section-kicker">HOW I BUILD</p><h2 class="giant reveal">SKILLS<br>IN PRACTICE.</h2><p>From provider feeds to publishing workflows.<br>Every capability connects to the work.</p></div><div class="capability-list" id="capability-list"></div><div class="craft-tools" id="craft-tools"></div></section>
+    <section class="services cream" id="services"><div class="services-head"><p class="section-kicker">THE USEFUL PART</p><h2 class="display reveal">WHAT I<br>CAN DO.</h2><p>From the first idea to the everyday details.</p></div><div id="service-list"></div></section>
+    <section class="early red"><div class="early-heading"><p class="section-kicker">WHERE IT STARTED</p><h2 class="display reveal">EARLY<br>EXPERIMENTS.</h2><p>Small projects in interfaces, JavaScript<br>and building for the web.</p></div><div class="early-grid" id="early-grid"></div></section>
+    <section class="availability cream"><p class="accent">The next chapter</p><div class="availability-layout"><img src="assets/sachin-cutout.webp" alt="Sachin Bhosale" loading="lazy"><h2 class="display reveal">AVAILABLE<br>FOR WORK.</h2><div class="availability-copy"><p>Freelance projects.<br>Ongoing WordPress care.<br>Full-time & remote roles.</p><p>I help businesses build and run data-driven WordPress sites, custom plugins and the systems behind them.</p><a href="#contact" class="line-button">LET’S WORK TOGETHER</a></div></div></section>
+    <section class="contact blue" id="contact"><p class="section-kicker">HAVE A PROJECT OR OPPORTUNITY?</p><h2 class="contact-title reveal">LET’S<br>BUILD.</h2><div class="contact-grid"><div><p>A website to build. A role to fill.<br>Let’s start with a conversation.</p><a class="contact-email" href="mailto:sachin.work2424@gmail.com">sachin.work2424@gmail.com</a><p class="small">Nagpur, Maharashtra, India · IST (UTC+5:30)</p><div class="social-links"><a href="https://github.com/sachinbhosale07" target="_blank" rel="noopener">GITHUB</a><a href="https://www.linkedin.com/in/sachin-bhosale04/" target="_blank" rel="noopener">LINKEDIN</a><a href="assets/Sachin-Bhosale-Resume.pdf" target="_blank" rel="noopener">RESUME</a></div></div><form id="contact-form" action="https://getform.io/f/53b06dfa-c85b-4eed-b55c-a76a940adbcf" method="POST"><label>Your name<input name="name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Your project or opportunity<textarea name="message" rows="3" required></textarea></label><button class="line-button" type="submit">SEND MESSAGE</button><p id="form-status" role="status" aria-live="polite"></p></form></div><footer><a class="footer-name" href="#top">SACHIN BHOSALE</a><p>© <span id="copyright-year">2026</span> · Made with care, in Nagpur.</p><a href="#top">BACK TO TOP</a></footer></section>
+  </main>
+  <button class="motion-toggle" id="motion-toggle" aria-pressed="true" aria-label="Turn off animations"><span aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>Motion on</b></button>
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title"><button class="dialog-close" aria-label="Close case study">CLOSE ×</button><div id="case-content"></div></dialog>
+  <svg width="0" height="0" class="svg-defs" aria-hidden="true"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="3"/></filter><filter id="boil"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="3" result="noise"><animate attributeName="seed" values="3;10;17" dur=".375s" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="noise" scale="2"/></filter></defs></svg>
+  <noscript><div class="no-script">This portfolio needs JavaScript to show the project archive. Contact <a href="mailto:sachin.work2424@gmail.com">sachin.work2424@gmail.com</a> or <a href="assets/Sachin-Bhosale-Resume.pdf">download the resume</a>.</div><style>.intro{display:none}</style></noscript>
+</body>
+</html>
