@@ -40,7 +40,7 @@
     if (!p) return;
     $('#case-content').innerHTML = `<div class="case-hero"><p class="eyebrow">BEHIND THE PROJECT · ${esc(p.status)}</p><h2 id="case-title">${esc(p.name)}</h2><p>${esc(p.description)}</p></div><img class="case-image" src="${esc(p.cover)}" alt="${esc(p.name)} ${p.url?'homepage screenshot':'project preview'}"><div class="case-body"><h3>My contribution</h3><p class="case-role">${esc(p.role)}</p><p class="small">${esc(p.stack.join(' · '))}</p><h3>The problem</h3><p>${esc(p.problem)}</p><h3>What I worked on</h3><ul>${p.built.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${p.engineering?.length?`<h3>Engineering details</h3>${p.engineering.map(e=>`<div class="case-engineering"><p><strong>${esc(e.title)}</strong></p><p>${esc(e.detail)}</p></div>`).join('')}`:''}<h3>Where it stands</h3><p>${esc(p.outcome)}</p>${p.url?`<a class="line-button" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.linkLabel || 'Visit website')}</a>`:''}</div>`;
     previousFocus = document.activeElement;
-    dialog.showModal(); lenis?.stop(); document.body.classList.add('locked');
+    dialog.showModal(); dialog.scrollTop=0; lenis?.stop(); document.body.classList.add('locked');
     $('.dialog-close').focus();
   }
   function closeCase() { dialog.close(); }

@@ -33,3 +33,6 @@
 /* Match the image box to the portrait ratio used by the dissolve effect. */
 .intro-portrait{width:auto}
 .journey-image img{height:auto}
+
+/* Keep touch and wheel scrolling inside the native project dialog. */
+.case-dialog{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
