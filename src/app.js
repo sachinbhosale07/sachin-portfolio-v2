@@ -5,7 +5,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const reducedPreference = matchMedia('(prefers-reduced-motion: reduce)');
   let motion = !reducedPreference.matches && localStorage.getItem('sachin-v2-motion') !== 'off';
-  let data, lenis, motionContext, menuOpen = false, previousFocus, entered = false;
+  let data, lenis, motionContext, journeyYear, menuOpen = false, previousFocus, entered = false;
   const intro = $('#intro'), enter = $('#enter'), menu = $('#menu'), menuToggle = $('#menu-toggle'), dialog = $('#case-dialog');
   document.body.classList.add('locked');
   if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger, window.SplitText);
@@ -18,7 +18,7 @@
     $('#feature-scenes').innerHTML = featured.map((id, i) => {
       const p = data.caseStudies.find(p => p.id === id);
       const title = ({affdigest:'AFF<br>DIGEST',esimaddict:'eSIM<br>ADDICT','fitness-buddy':'FITNESS<br>BUDDY'})[id];
-      return `<section class="feature-scene ${['cream','blue','red'][i]}" aria-labelledby="feature-${p.id}"><p class="section-kicker">${esc(p.category)} · ${esc(p.status)}</p><h2 id="feature-${p.id}" class="feature-name reveal">${title}</h2><div class="feature-layout"><div class="feature-image rough-frame"><img src="${esc(p.cover)}" alt="${esc(p.name)} project illustration" loading="lazy" width="1000" height="525"></div><div class="feature-info"><p class="small">${esc(p.stack.join(' · '))}</p><p>${esc(p.description)}</p><button class="line-button" data-case="${p.id}">EXPLORE THE PROJECT</button></div></div></section>`;
+      return `<section class="feature-scene ${['cream','blue','red'][i]}" aria-labelledby="feature-${p.id}"><p class="section-kicker">${esc(p.category)} · ${esc(p.status)}</p><h2 id="feature-${p.id}" class="feature-name reveal">${title}</h2><div class="feature-layout"><div class="feature-image rough-frame"><img src="${esc(p.cover)}" alt="${esc(p.name)} ${p.url?'homepage screenshot':'project preview'}" loading="lazy" width="1440" height="900"></div><div class="feature-info"><p class="small">${esc(p.stack.join(' · '))}</p><p>${esc(p.description)}</p><button class="line-button" data-case="${p.id}">EXPLORE THE PROJECT</button></div></div></section>`;
     }).join('');
     $('#filters').innerHTML = ['All work','Featured','WordPress','Headless','Web apps','Plugins'].map((label,i) => `<button data-filter="${esc(label)}" aria-pressed="${i===0}">${esc(label)}</button>`).join('');
     renderProjects('All work');
@@ -26,7 +26,7 @@
     $('#craft-tools').innerHTML = ['WordPress','Next.js','TypeScript','PHP','Supabase','Technical SEO','AI-assisted development'].map(s => `<span>${esc(s)}</span>`).join('');
     $('#service-list').innerHTML = data.services.map(s => `<article><h3>${esc(s.name)}</h3><p>${esc(s.description)}</p></article>`).join('');
     $('#early-grid').innerHTML = data.earlyProjects.map(p => `<article class="early-item"><a class="rough-frame" href="${esc(p.code)}" target="_blank" rel="noopener" aria-label="View ${esc(p.name)} on GitHub"><img src="${esc(p.image)}" alt="${esc(p.name)} illustrated cover" loading="lazy" width="1000" height="525"></a><h3><a href="${esc(p.code)}" target="_blank" rel="noopener">${esc(p.name)}</a></h3><p>${esc(p.text)}</p><p class="small">${esc(p.tags.join(' · '))}</p></article>`).join('');
-    $('#year-display').innerHTML = [2,0,2,3].map(d => `<span class="digit" aria-hidden="true"><span class="digit-track" style="transform:translateY(-${d*10}%)">${Array.from({length:10},(_,i)=>`<span>${i}</span>`).join('')}</span></span>`).join('');
+    $('#year-display').innerHTML = [2,0,2,3].map(d => `<span class="digit" aria-hidden="true"><span class="digit-track" style="--digit:${d}">${Array.from({length:10},(_,i)=>`<span>${i}</span>`).join('')}</span></span>`).join('');
   }
   function renderProjects(filter) {
     const projects = data.caseStudies.filter(p => filter === 'All work' || (filter === 'Featured' ? p.featured : p.groups.includes(filter)));
@@ -38,7 +38,7 @@
   function openCase(id) {
     const p = data.caseStudies.find(p => p.id === id);
     if (!p) return;
-    $('#case-content').innerHTML = `<div class="case-hero"><p class="eyebrow">BEHIND THE PROJECT · ${esc(p.status)}</p><h2 id="case-title">${esc(p.name)}</h2><p>${esc(p.description)}</p></div><img class="case-image" src="${esc(p.cover)}" alt="${esc(p.name)} project cover"><div class="case-body"><h3>My contribution</h3><p class="case-role">${esc(p.role)}</p><p class="small">${esc(p.stack.join(' · '))}</p><h3>The problem</h3><p>${esc(p.problem)}</p><h3>What I worked on</h3><ul>${p.built.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${p.engineering?.length?`<h3>Engineering details</h3>${p.engineering.map(e=>`<div class="case-engineering"><p><strong>${esc(e.title)}</strong></p><p>${esc(e.detail)}</p></div>`).join('')}`:''}<h3>Where it stands</h3><p>${esc(p.outcome)}</p>${p.url?`<a class="line-button" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.linkLabel || 'Visit website')}</a>`:''}</div>`;
+    $('#case-content').innerHTML = `<div class="case-hero"><p class="eyebrow">BEHIND THE PROJECT · ${esc(p.status)}</p><h2 id="case-title">${esc(p.name)}</h2><p>${esc(p.description)}</p></div><img class="case-image" src="${esc(p.cover)}" alt="${esc(p.name)} ${p.url?'homepage screenshot':'project preview'}"><div class="case-body"><h3>My contribution</h3><p class="case-role">${esc(p.role)}</p><p class="small">${esc(p.stack.join(' · '))}</p><h3>The problem</h3><p>${esc(p.problem)}</p><h3>What I worked on</h3><ul>${p.built.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>${p.engineering?.length?`<h3>Engineering details</h3>${p.engineering.map(e=>`<div class="case-engineering"><p><strong>${esc(e.title)}</strong></p><p>${esc(e.detail)}</p></div>`).join('')}`:''}<h3>Where it stands</h3><p>${esc(p.outcome)}</p>${p.url?`<a class="line-button" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.linkLabel || 'Visit website')}</a>`:''}</div>`;
     previousFocus = document.activeElement;
     dialog.showModal(); lenis?.stop(); document.body.classList.add('locked');
     $('.dialog-close').focus();
@@ -56,7 +56,19 @@
     if(menuOpen){previousFocus=document.activeElement;lenis?.stop();document.body.classList.add('locked');menu.style.visibility='visible';if(window.gsap&&motion){gsap.to(menu,{clipPath:'inset(0 0 0%)',duration:.75,ease:'power3.inOut'});gsap.fromTo('.menu-chapters span',{yPercent:110,rotation:3},{yPercent:0,rotation:0,stagger:.09,duration:.9,ease:'power3.out',delay:.15});}else menu.style.clipPath='inset(0 0 0%)';setTimeout(()=>$('.menu-chapters a').focus({preventScroll:true}),motion?300:0);}else{if(window.gsap&&motion)gsap.to(menu,{clipPath:'inset(0 0 100%)',duration:.65,ease:'power3.inOut',onComplete:()=>{if(!menuOpen)menu.style.visibility='hidden';}});else{menu.style.clipPath='inset(0 0 100%)';menu.style.visibility='hidden';}document.body.classList.remove('locked');lenis?.start();menuToggle.focus({preventScroll:true});}
   }
   menuToggle.addEventListener('click',()=>toggleMenu());
-  function headerTheme(){const section=$$('main section').find(s=>{const r=s.getBoundingClientRect();return r.top<=50&&r.bottom>50;});$('.header').style.color=menuOpen||section?.matches('.blue,.red,.hero')?'var(--cream)':'var(--navy)';}
+  function updateJourneyYear(animate=true) {
+    const stories=$$('.journey-stories article'),tracks=$$('.digit-track');
+    if(!tracks.length||!stories.length)return;
+    const active=stories.filter(el=>el.getBoundingClientRect().top<=innerHeight*.55).at(-1)||stories[0];
+    const year=active.dataset.year;
+    if(animate&&journeyYear===year)return;
+    journeyYear=year;$('#year-display').setAttribute('aria-label',year);
+    [...year].forEach((digit,i)=>{
+      if(window.gsap&&motion&&animate)gsap.to(tracks[i],{'--digit':Number(digit),duration:.65,delay:i*.06,ease:'power3.inOut',overwrite:true});
+      else{window.gsap?.killTweensOf(tracks[i]);tracks[i].style.setProperty('--digit',digit);}
+    });
+  }
+  function headerTheme(){const section=$$('main section').find(s=>{const r=s.getBoundingClientRect();return r.top<=50&&r.bottom>50;});$('.header').style.color=menuOpen||section?.matches('.blue,.red,.hero')?'var(--cream)':'var(--navy)';updateJourneyYear();}
   window.addEventListener('scroll',headerTheme,{passive:true});
   menuToggle.addEventListener('click',headerTheme);
   document.addEventListener('keydown',e=>{if(!menuOpen)return;if(e.key==='Escape')toggleMenu(false);if(e.key==='Tab'){const items=[menuToggle,...$$('a',menu)];const first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}});
@@ -66,6 +78,7 @@
     motionContext?.revert(); lenis?.destroy(); lenis=null;
     document.documentElement.classList.toggle('motion-reduced',!motion);
     $('#motion-toggle').setAttribute('aria-pressed',String(motion));$('#motion-toggle').setAttribute('aria-label',motion?'Turn off animations':'Turn on animations');$('#motion-toggle b').textContent=motion?'Motion on':'Motion off';
+    updateJourneyYear(false);
     if(!window.gsap||!window.ScrollTrigger||!motion)return;
     lenis = window.Lenis ? new Lenis({autoRaf:true,smoothWheel:true,lerp:.085,anchors:false}) : null;
     lenis?.on('scroll',ScrollTrigger.update);
@@ -82,9 +95,7 @@
       $$('.feature-image').forEach((el,i)=>gsap.fromTo(el,{y:60,rotation:i%2?5:-5},{y:-45,rotation:i%2?-2:2,ease:'none',scrollTrigger:{trigger:el.closest('section'),start:'top bottom',end:'bottom top',scrub:1}}));
       gsap.fromTo('.photo-break img',{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.photo-break',start:'top bottom',end:'bottom top',scrub:1}});
       gsap.fromTo('.availability-layout>img',{y:100},{y:0,ease:'none',scrollTrigger:{trigger:'.availability',start:'top bottom',end:'bottom bottom',scrub:1}});
-      const tracks=$$('.digit-track');
-      $$('.journey-stories article').forEach(el=>ScrollTrigger.create({trigger:el,start:'top 55%',end:'bottom 55%',onEnter:()=>rollYear(el.dataset.year),onEnterBack:()=>rollYear(el.dataset.year)}));
-      function rollYear(year){$('#year-display').setAttribute('aria-label',year);[...year].forEach((d,i)=>gsap.to(tracks[i],{yPercent:-Number(d)*10,duration:.65,delay:i*.06,ease:'power3.inOut',overwrite:true}));}
+
     });
     document.fonts.ready.then(()=>ScrollTrigger.refresh());
   }
